@@ -1,0 +1,28 @@
+{
+ "app": "stress-dsr-loan-limit-calc",
+ "host": "stress-dsr-loan-limit-calc.enjoy-onepage.com",
+ "watch": false,
+ "status": "unverified",
+ "checked": "",
+ "soft_days": 60,
+ "hard_days": 120,
+ "grace_days": 31,
+ "hide": [],
+ "pages": [
+  "guide-40years-term.html",
+  "guide-credit-loan-dsr.html",
+  "guide-newborn-loan.html",
+  "guide-rate-type.html",
+  "income-100m.html",
+  "income-4000.html",
+  "income-5000.html",
+  "income-6000.html",
+  "income-7000.html",
+  "income-8000.html",
+  "index.html"
+ ],
+ "values": {},
+ "sources": {},
+ "valid_until": "2026-12-31",
+ "note": "이 페이지의 금액·비율은 2026년 기준"
+}
